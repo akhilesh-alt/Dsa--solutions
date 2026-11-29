@@ -198,6 +198,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0011-container-with-most-water) |
 | [0046-permutations](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -366,6 +367,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0011-container-with-most-water) |
 | [0561-array-partition](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0561-array-partition) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -423,6 +425,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0061-rotate-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/0160-intersection-of-two-linked-lists) |
