@@ -303,6 +303,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3903-smallest-stable-index-i) |
@@ -338,6 +339,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Bit Manipulation
 |  |
