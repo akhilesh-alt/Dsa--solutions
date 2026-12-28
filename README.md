@@ -323,6 +323,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Sorting
 |  |
@@ -501,6 +502,7 @@
 | [2256-minimum-average-difference](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
