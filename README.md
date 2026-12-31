@@ -722,4 +722,8 @@
 |  |
 | ------- |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/akhilesh-alt/Dsa--solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
